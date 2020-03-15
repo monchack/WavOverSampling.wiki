@@ -1,4 +1,4 @@
-WavOverSampling is an implementation example of high quality 2x sampling converter.
+WavOverSampling is an implementation example of high quality 8x sampling converter.
 (Boost is required.)
 
 Input format and output format are fixed; Accepts only 44.1kHz/16bit, outputs only 352.8kHz/32bit
